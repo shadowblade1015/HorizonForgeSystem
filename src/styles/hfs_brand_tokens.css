@@ -1,0 +1,60 @@
+/* Horizon Forge Systems — brand tokens (canonical values from the design handoff) */
+:root {
+  /* Accents */
+  --hfs-ember: #b94214; /* Ember Copper — primary accent */
+  --hfs-ember-deep: #9a3412; /* Deep Ember — hover */
+  --hfs-ember-forge: #f97316; /* Forge Ember — sparks/gradients only, never body text on white */
+
+  /* Neutrals */
+  --hfs-charcoal: #15191d; /* Forge Charcoal — text, dark sections */
+  --hfs-ink: #0f1215; /* Forge Ink — footer */
+  --hfs-graphite: #242b31; /* Graphite — raised dark cards */
+  --hfs-white: #ffffff;
+  --hfs-ash: #f7f5f2; /* Soft Ash */
+  --hfs-mist: #e7ecf0; /* Blueprint Mist — borders */
+  --hfs-placeholder: #9aa3ab;
+
+  /* Secondary body text on white/ash (deliberate darkening of Steel #6E7073) */
+  --color-text-secondary-strong: #3a4248;
+
+  /* Blueprint */
+  --hfs-blueprint-blue: #2d5f7f;
+  --hfs-hero-night: #070a0b;
+  --hfs-navy-section: #0b141d;
+  --hfs-navy-card: #0e1c28;
+  --hfs-navy-chip-raw: #13212d;
+  --hfs-navy-chip-forged: #0f1e2a;
+  --hfs-blueprint-light: #7fb0cc;
+  --hfs-blueprint-dim: #5e8ba5;
+  --hfs-on-navy: #eaf2f6;
+  --hfs-on-navy-soft: #dce6ec;
+
+  /* States */
+  --hfs-state-raw: #f6a6a0;
+  --hfs-state-forged: #6ee7b7;
+  --hfs-error: #b42318;
+  --hfs-success: #2f855a;
+  --hfs-success-bg: #e6f2ec;
+
+  /* Seams */
+  --hfs-seam-heat: linear-gradient(
+    90deg,
+    #15191d 0%,
+    #9a3412 30%,
+    #b94214 55%,
+    #f97316 80%,
+    #15191d 100%
+  );
+  --hfs-seam-blue: linear-gradient(
+    90deg,
+    #0b141d 0%,
+    #2d5f7f 32%,
+    #7fb0cc 54%,
+    #2d5f7f 72%,
+    #0b141d 100%
+  );
+
+  /* Type */
+  --hfs-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --hfs-font-mono: 'Noto Sans Mono', monospace;
+}

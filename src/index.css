@@ -1,0 +1,209 @@
+@import 'tailwindcss';
+@import './styles/hfs_brand_tokens.css';
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--hfs-white);
+  color: var(--hfs-charcoal);
+  font-family: var(--hfs-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--hfs-ember);
+}
+a:hover {
+  color: var(--hfs-ember-deep);
+}
+
+::selection {
+  background: rgba(185, 66, 20, 0.16);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--hfs-placeholder);
+}
+
+@keyframes hfsPulse {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+/* Content container */
+.hfs-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+/* Buttons */
+.hfs-btn-ember {
+  background: var(--hfs-ember);
+  color: var(--hfs-white);
+  border: none;
+  border-radius: 999px;
+  font-family: var(--hfs-font-sans);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.hfs-btn-ember:hover {
+  background: var(--hfs-ember-deep);
+}
+
+.hfs-btn-ghost-dark {
+  background: transparent;
+  color: var(--hfs-white);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  font-family: var(--hfs-font-sans);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.hfs-btn-ghost-dark:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hfs-btn-secondary {
+  background: var(--hfs-white);
+  color: var(--hfs-charcoal);
+  border: 1px solid var(--hfs-mist);
+  border-radius: 999px;
+  font-family: var(--hfs-font-sans);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.hfs-btn-secondary:hover {
+  background: var(--hfs-ash);
+}
+
+/* Nav */
+.hfs-navlink {
+  background: none;
+  border: none;
+  padding: 6px 2px;
+  font-family: var(--hfs-font-sans);
+  font-size: 14.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.hfs-navlink:hover {
+  color: var(--hfs-ember-forge);
+}
+
+.hfs-nav-links {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+.hfs-nav-cta {
+  display: inline-flex;
+}
+.hfs-burger {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  color: var(--hfs-white);
+  cursor: pointer;
+}
+
+@media (max-width: 879.98px) {
+  .hfs-nav-links,
+  .hfs-nav-cta {
+    display: none;
+  }
+  .hfs-heat-rail {
+    display: none;
+  }
+}
+@media (min-width: 880px) {
+  .hfs-burger {
+    display: none;
+  }
+}
+
+/* Cards */
+.hfs-card-rise-6 {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.hfs-card-rise-6:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 60px rgba(21, 25, 29, 0.1);
+}
+
+.hfs-card-rise-8 {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.hfs-card-rise-8:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* FIG. 01 card corner marks */
+.hfs-forge-card::before {
+  content: '+';
+  position: absolute;
+  top: 6px;
+  left: 12px;
+  color: var(--hfs-blueprint-dim);
+  font-family: var(--hfs-font-mono);
+  font-size: 14px;
+}
+.hfs-forge-card::after {
+  content: '+';
+  position: absolute;
+  bottom: 6px;
+  right: 12px;
+  color: var(--hfs-blueprint-dim);
+  font-family: var(--hfs-font-mono);
+  font-size: 14px;
+}
+
+/* Form fields */
+.hfs-field {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--hfs-white);
+  border: 1px solid var(--hfs-mist);
+  border-radius: 12px;
+  padding: 13px 14px;
+  font-family: var(--hfs-font-sans);
+  font-size: 14.5px;
+  color: var(--hfs-charcoal);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.hfs-field:focus {
+  border-color: var(--hfs-ember);
+  box-shadow: 0 0 0 3px rgba(185, 66, 20, 0.16);
+  outline: none;
+}
+.hfs-field--error {
+  border-color: var(--hfs-error);
+}
